@@ -1,0 +1,55 @@
+name: polyglot_live
+description: "PolyGlot Live - Real-time voice translation app"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Speech Recognition
+  speech_to_text: ^6.6.0
+  
+  # Audio Recording for cloud transcription
+  record: ^5.1.0
+  path_provider: ^2.1.2
+  
+  # Text to Speech
+  flutter_tts: ^3.8.5
+  
+  # Translation (Google ML Kit - Offline capable for mobile)
+  google_mlkit_translation: ^0.11.0
+  
+  # HTTP for web translation API
+  http: ^1.2.0
+  
+  # Permissions Handler
+  permission_handler: ^11.1.0
+  
+  # URL Launcher
+  url_launcher: ^6.2.2
+  
+  # UI Enhancements
+  flutter_animate: ^4.3.0
+  google_fonts: ^6.1.0
+  
+  # Audio visualization
+  avatar_glow: ^3.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
